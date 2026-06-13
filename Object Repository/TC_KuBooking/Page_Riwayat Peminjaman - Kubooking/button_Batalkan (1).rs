@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Batalkan (1)</name>
+   <tag></tag>
+   <elementGuidId>503ecab3-d79a-4c77-a45f-a195fa2ec947</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.block.text-left</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>8a5d82c5-faa6-430c-96b9-acf412f56904</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>26c52092-fd63-4fe2-95a8-b392907b52bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>block w-full text-left px-3 py-2 hover:bg-slate-50</value>
+      <webElementGuid>25f11a25-094e-41d0-b39a-a688cc54f164</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>handleCancel(190)</value>
+      <webElementGuid>46b6e1d8-1a8b-45a1-a7f7-23621fcef000</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Batalkan
+            </value>
+      <webElementGuid>aa2d4c85-772b-4fdd-b8fa-8c4f7e0f8cb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-681f3aaebbf649928414786dd837abd2</value>
+      <webElementGuid>a9ec3a55-c78e-43fb-96d8-8d7cc82f3c7a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ')]</value>
+      <webElementGuid>72088b3c-68f0-4495-a302-10872d415ffc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' block ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ')]</value>
+      <webElementGuid>01428aaa-2622-4756-83f7-b43c85b41d3a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '
+                Batalkan
+            ' or . = '
+                Batalkan
+            ')]</value>
+      <webElementGuid>8a036f17-ae0b-4035-9b18-51da6e70fd01</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

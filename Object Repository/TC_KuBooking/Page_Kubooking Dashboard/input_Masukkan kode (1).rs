@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Masukkan kode (1)</name>
+   <tag></tag>
+   <elementGuidId>a4212ecc-9f18-4c7b-b16a-dacbf2ddfbab</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'kodeKelompokInput']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#kodeKelompokInput</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>9b53b435-26dd-457a-9d79-bf68f4884b7d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>kodeKelompokInput</value>
+      <webElementGuid>62df9c1b-7cdf-45c2-8e60-5b77f4c30ad5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>03324d90-b333-4dfb-a76e-6ad6ee957622</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Masukkan kode</value>
+      <webElementGuid>5b2a9581-ce9b-4a14-8f7e-21dd36c2c5aa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring focus:ring-blue-300 text-gray-700 mb-6</value>
+      <webElementGuid>8eec8693-5fd7-4926-a174-63694741ae33</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b03514da8080c9a6077137afd1575cdd</value>
+      <webElementGuid>bf72421f-fd10-4c7d-b012-8abd001a568e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'kodeKelompokInput']</value>
+      <webElementGuid>505e321f-aa92-4abe-9fa6-079e72b4f13a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'kodeKelompokInput']</value>
+      <webElementGuid>6a13f1f8-5c43-44ce-8353-396aeea9c797</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = 'kodeKelompokInput' and @type = 'text' and @placeholder = 'Masukkan kode']</value>
+      <webElementGuid>bd8f6cb4-b0b8-4253-ad10-1cf1cd908ded</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

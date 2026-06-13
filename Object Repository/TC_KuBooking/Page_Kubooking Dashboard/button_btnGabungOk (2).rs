@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_btnGabungOk (2)</name>
+   <tag></tag>
+   <elementGuidId>35931007-09c6-4aa7-a428-7687e782b2d4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#btnGabungOk</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'btnGabungOk']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>80fe1124-b86d-48da-87d6-51770e3bc80a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>btnGabungOk</value>
+      <webElementGuid>2700084e-8f5e-40c5-b378-7c3b9def4dc4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>bg-[#274269] text-white px-5 py-2 rounded hover:bg-[#1f3555] transition</value>
+      <webElementGuid>b6f8593f-a392-4c1e-9011-40ce9bdffb29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+          Oke
+        </value>
+      <webElementGuid>7f5ce92a-1e4c-4e39-a72f-f7285e7408a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e61f8ed7d2df50cd111cd5fc093ebfef</value>
+      <webElementGuid>73c19b83-54ce-4c09-845e-c26ce80ee9f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'btnGabungOk']</value>
+      <webElementGuid>a43063c5-6eb7-4072-ab5d-6b36dec82b29</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'btnGabungOk']</value>
+      <webElementGuid>b394a9eb-101d-4086-840b-2f6d550214c0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'btnGabungOk' and (text() = '
+          Oke
+        ' or . = '
+          Oke
+        ')]</value>
+      <webElementGuid>d0b1b108-8331-4ffd-ae2d-0fe8f4deb494</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

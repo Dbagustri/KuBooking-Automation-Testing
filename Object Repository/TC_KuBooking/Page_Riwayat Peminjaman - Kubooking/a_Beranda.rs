@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Beranda</name>
+   <tag></tag>
+   <elementGuidId>33f40f95-a654-475f-98da-02a2ace8d6a2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.md\:text-sm[href=&quot;index\.php\?controller\=userBooking\&amp;action\=home&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-sm ') and (@href = 'index.php?controller=userBooking&amp;action=home')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>38ae2cb8-422a-422e-b178-868991099c9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>index.php?controller=userBooking&amp;action=home</value>
+      <webElementGuid>3b02e366-adf2-497d-9a7b-16e2df44f40a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-3 text-xs md:text-sm hover:underline</value>
+      <webElementGuid>2ae3ba7f-e81c-4fe2-9309-7de95eaaa777</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Beranda</value>
+      <webElementGuid>abccb792-e6c4-4097-be77-c87d86dfca68</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-478f93a0dad82a95ec0581e22bee03cd</value>
+      <webElementGuid>e462a8a5-0dc5-4117-8200-de3d5c35e207</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-sm ') and (@href = 'index.php?controller=userBooking&amp;action=home')]</value>
+      <webElementGuid>3da1da94-0192-41df-a9bd-a134bf6af9bb</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-sm ') and (@href = 'index.php?controller=userBooking&amp;action=home')]</value>
+      <webElementGuid>aa991a3c-65b9-4d75-bb6a-c742ec3ecf23</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'index.php?controller=userBooking&amp;action=home' and (text() = 'Beranda' or . = 'Beranda')]</value>
+      <webElementGuid>f7c27b3d-2ff1-43dd-b8be-c45a42019ece</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

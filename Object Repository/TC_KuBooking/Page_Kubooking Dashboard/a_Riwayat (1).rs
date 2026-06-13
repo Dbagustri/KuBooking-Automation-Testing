@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Riwayat (1)</name>
+   <tag></tag>
+   <elementGuidId>30cfda78-a563-4777-b8ef-ee3977f13a95</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;index\.php\?controller\=userBooking\&amp;action\=riwayat&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = 'index.php?controller=userBooking&amp;action=riwayat']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>8834c86e-efbb-4152-a327-f0c5e423d6b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>index.php?controller=userBooking&amp;action=riwayat</value>
+      <webElementGuid>e61fdf92-6485-4ddb-8576-1177ecc0275e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-3 text-xs md:text-sm hover:underline</value>
+      <webElementGuid>2a08e4d2-1078-4e30-8634-bbbba27d6262</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Riwayat</value>
+      <webElementGuid>3a444992-3b88-42b5-ab5e-9fe20793bca9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1c0fb986986d3f07954c5736dcb29063</value>
+      <webElementGuid>6ac8a0e9-71e1-4920-a282-d4ac8de7ae8b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = 'index.php?controller=userBooking&amp;action=riwayat']</value>
+      <webElementGuid>a498f2cd-4193-4da0-869d-04a6a2d61415</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = 'index.php?controller=userBooking&amp;action=riwayat']</value>
+      <webElementGuid>d6e9c89b-9552-41c9-94bd-7b4badfceaf3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'index.php?controller=userBooking&amp;action=riwayat' and (text() = 'Riwayat' or . = 'Riwayat')]</value>
+      <webElementGuid>c534180a-9eb1-4024-82f5-6b6f2003b22e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
